@@ -17,7 +17,7 @@ import re
 # --- GOOGLE SHEETS DB SETUP ---
 
 # Constants - TODO: REPLACE WITH A NEW SHEET URL TO AVOID DATA COLLISION WITH PRINT SERVICE
-SPREADSHEET_URL = "https://docs.google.com/spreadsheets/d/1GA6TMom4CouSNFEesCEANqe3ZtP2MKk4d9PfsTXmPRQ/edit?gid=0#gid=0"
+SPREADSHEET_URL = "https://docs.google.com/spreadsheets/d/1wBPxB9nqrMZkTDLwoBCoKoZSHybvFiKrp9vGognXSl0/edit?usp=sharing"
 
 def check_secrets():
     if "gsheets" not in st.secrets.get("connections", {}):
